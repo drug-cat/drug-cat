@@ -1,179 +1,189 @@
 <div align="center">
 
-```text
-     ██████╗ ██████╗ ██╗   ██╗ ██████╗       ██████╗ █████╗ ████████╗
-     ██╔══██╗██╔══██╗██║   ██║██╔════╝      ██╔════╝██╔══██╗╚══██╔══╝
-  ██║  ██║██████╔╝██║   ██║██║  ███╗     ██║     ███████║   ██║
-  ██║  ██║██╔══██╗██║   ██║██║   ██║     ██║     ██╔══██║   ██║
-  ██████╔╝██║  ██║╚██████╔╝╚██████╔╝     ╚██████╗██║  ██║   ██║
-  ╚═════╝ ╚═╝  ╚═╝ ╚═════╝  ╚═════╝       ╚═════╝╚═╝  ╚═╝   ╚═╝
-```
+<!-- WINDOWS 98 TITLE BAR HEADER -->
+<img src="https://img.shields.io/badge/%F0%9F%96%A5%EF%B8%8F_System_Properties-drug--cat.sys_(Windows_98_SE)-000080?style=for-the-badge&labelColor=C0C0C0" alt="drug-cat Windows 98 SE" />
 
-### `LOW-LEVEL ENGINEERING // EMBEDDED SYSTEMS // BUILDING FROM ZERO`
+<br />
 
-<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2400&pause=700&color=2DE2C5&center=true&vCenter=true&width=700&lines=I+work+close+to+the+machine.;Embedded+systems.+Assembly.+Digital+logic.;I+build+tools%2C+languages%2C+and+engines.;Less+magic.+More+understanding.">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2400&pause=700&color=2DE2C5&center=true&vCenter=true&width=700&lines=I+work+close+to+the+machine.;Embedded+systems.+Assembly.+Digital+logic.;I+build+tools%2C+languages%2C+and+engines.;Less+magic.+More+understanding." alt="Animated introduction" />
+<a href="https://readme-typing-svg.demolab.com?font=Tahoma&weight=700&size=15&duration=2600&pause=800&color=008080&center=true&vCenter=true&width=640&lines=Microsoft+Windows+98+SE+%2F%2F+drug-cat+Workbench;Embedded+Systems+%C2%B7+x86-64+Assembly+%C2%B7+Digital+Logic;Building+languages%2C+tools%2C+and+engines+from+zero.;Less+magic.+More+understanding.+=%5E._.%5E=">
+  <img src="https://readme-typing-svg.demolab.com?font=Tahoma&weight=700&size=15&duration=2600&pause=800&color=008080&center=true&vCenter=true&width=640&lines=Microsoft+Windows+98+SE+%2F%2F+drug-cat+Workbench;Embedded+Systems+%C2%B7+x86-64+Assembly+%C2%B7+Digital+Logic;Building+languages%2C+tools%2C+and+engines+from+zero.;Less+magic.+More+understanding.+=%5E._.%5E=" alt="Windows 98 status line" />
 </a>
 
-[ `REPOSITORIES` ](https://github.com/drug-cat?tab=repositories) ·
-[ `PROJECTS` ](https://github.com/drug-cat?tab=repositories) ·
-[ `SOURCE CODE` ](https://github.com/drug-cat)
+<br />
+
+<kbd><a href="https://github.com/drug-cat?tab=repositories">🗀 Explore C:\WORKBENCH</a></kbd> · <kbd><a href="https://github.com/drug-cat">🖳 System Info</a></kbd> · <kbd><a href="https://github.com/drug-cat?tab=stars">⭐ Favorites</a></kbd>
 
 </div>
 
 ---
 
+<p align="center">
+  <a href="https://github.com/drug-cat?tab=repositories">
+    <img src="./win98-drug-cat.svg" alt="drug-cat Windows 98 System Properties" width="100%" />
+  </a>
+</p>
+
+### <kbd>🖳 C:\WINDOWS\SYSTEM\drug-cat.cpl — General Properties</kbd> <kbd>_</kbd> <kbd>□</kbd> <kbd>X</kbd>
+
+<table>
+<tr>
+<td width="34%" valign="top">
+
 ```text
-┌─ IDENTITY ────────────────────────────────────────────────────────────────┐
-│  HANDLE   drug-cat                                                        │
-│  CORE     Embedded Systems / Low-Level Software / Digital Design          │
-│  MODE     Design → Implement → Measure → Debug → Repeat                   │
-│  BIRTH    28 December 2008                                                │
-└───────────────────────────────────────────────────────────────────────────┘
+   ┌──────────────────┐
+   │  /\_/\   98 SE   │
+   │ ( o.o )  [CPU0]  │
+   │  > ^ <   ONLINE  │
+   └────────┬─────────┘
+        ┌───┴───┐
+        └───────┘
+  HANDLE : drug-cat
+  BUILD  : 28 Dec 2008
+  RING   : 0 (Close to metal)
 ```
 
+</td>
+<td width="66%" valign="top">
+
+**System Summary:**
 I'm an **embedded systems engineer** drawn to the layers most people prefer to abstract away: registers, memory, instruction sets, timing, interfaces, and the boundary between software and hardware.
 
-I build more than applications. I work on **programming languages, engineering tools, inventory software, and a game engine written in pure assembly**. Some projects are public today; others are still being developed and will be released when they're ready to be inspected.
+I work on **programming languages, engineering tools, component inventory software, and a 3D game engine written in pure assembly**.
 
-> **My rule:** if I depend on a system, I want to understand what happens underneath it.
+> <kbd>ℹ️ Rule.hlp</kbd> *If I depend on a system, I want to understand what happens underneath it.*
 
-## `01 / THE WORKBENCH`
+</td>
+</tr>
+</table>
+
+### <kbd>🐾 cat.exe — Register Cat Assistant</kbd> <kbd>_</kbd> <kbd>□</kbd> <kbd>X</kbd>
+
+```text
+  /\_/\   [MOV RAX, 0xCAFE]
+ ( o.o )  < Meow! All registers aligned. >
+  > ^ <   ───┬──────────────────────────
+  INSTRUCTION : MOV RAX, 0x70757272 ; "purr"
+  STATUS      : All registers aligned! Zero segmentation faults today =^._.^=
+```
+
+<details open>
+<summary><kbd>📁 C:\WORKBENCH\ — Open Project Explorer (4 items)</kbd> <kbd>_</kbd> <kbd>□</kbd> <kbd>X</kbd></summary>
+<br />
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [`3dre`](https://github.com/drug-cat/3dre)
-`GAME ENGINE / X86-64 ASSEMBLY`
+#### <kbd>⚙️ 3dre.asm</kbd> — [`drug-cat/3dre`](https://github.com/drug-cat/3dre)
+**Type:** `Game Engine / x86-64 Assembly`
 
-A 3D game-engine project built around the challenge of working at the machine level instead of hiding behind a high-level implementation language.
+A 3D game-engine project built around working directly at the machine level instead of hiding behind a high-level language.
 
-**Focus:** assembly · engine architecture · rendering internals
+- **Focus:** assembly · engine architecture · rendering internals
 
 </td>
 <td width="50%" valign="top">
 
-### [`QPLC`](https://github.com/drug-cat/QPLC)
-`LANGUAGE DESIGN / INDUSTRIAL AUTOMATION`
+#### <kbd>🎛️ QPLC.prg</kbd> — [`drug-cat/QPLC`](https://github.com/drug-cat/QPLC)
+**Type:** `Language Design / Industrial Automation`
 
-A high-level language project for expressing PLC control logic with a more structured programming experience.
+A high-level language project for expressing PLC control logic with a structured, deterministic programming experience.
 
-**Focus:** language design · compiler/toolchain concepts · PLC workflows
+- **Focus:** language design · compiler/toolchain · PLC workflows
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [`ASMFLOW`](https://github.com/drug-cat/ASMFLOW)
-`LOW-LEVEL COMPUTING`
+#### <kbd>⚡ ASMFLOW.sys</kbd> — [`drug-cat/ASMFLOW`](https://github.com/drug-cat/ASMFLOW)
+**Type:** `Low-Level Computing`
 
-An experimental computing project exploring low-level implementation and performance-oriented kernels.
+An experimental computing project exploring low-level implementation details and performance-oriented kernels.
 
-**Focus:** assembly · systems programming · computation
+- **Focus:** assembly · systems programming · computation
 
 </td>
 <td width="50%" valign="top">
 
-### [`VoltGrid`](https://github.com/drug-cat/VoltGrid)
-`ENGINEERING SOFTWARE / INVENTORY`
+#### <kbd>🧰 VoltGrid.exe</kbd> — [`drug-cat/VoltGrid`](https://github.com/drug-cat/VoltGrid)
+**Type:** `Engineering Software / Inventory`
 
-An inventory-management project for organizing electronic components and engineering supplies.
+An inventory-management utility for organizing electronic components, ICs, and hardware lab supplies.
 
-**Focus:** practical tooling · component organization · engineering workflows
+- **Focus:** practical tooling · component organization · lab workflows
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>More in development / not all work is public yet</b></summary>
+<summary><kbd>💾 C:\WORKBENCH\IN_DEV\ — Read Release Notes.txt</kbd></summary>
+<br />
 
-I'm also developing and exploring projects in areas such as:
-
-- A programming language and its tooling.
-- An inventory-management application.
-- A game engine written in pure assembly.
-- Embedded hardware/software systems and other engineering tools.
-
-This list describes project directions, not a claim that every item is finished or production-ready. Public repositories remain the source of truth for implementation and status.
+Also building and testing in local workspaces:
+- A custom programming language and its compiler toolchain.
+- An electronic component inventory desktop application.
+- A 3D game engine written in pure assembly.
+- Embedded hardware/software interfaces and practical engineering utilities.
 
 </details>
 
-## `02 / LANGUAGE STACK`
+</details>
 
-*Listed in my current order of familiarity — not percentage scores.*
+---
 
-```text
-MOST FAMILIAR
-     │
-     ▼
-  [ Python  ]  ██████████  tooling · automation · experiments
-  [ C++     ]  █████████   systems · performance-aware software
-  [ Assembly]  ████████    machine-level programming · engine internals
-  [ C       ]  ███████     embedded · low-level software
-  [ Verilog ]  ██████      digital logic · hardware description
-  [ VHDL    ]  █████       digital design · hardware description
-     │
-     ▼
-ALSO IMPORTANT: understanding the machine matters more than collecting languages.
-```
+### <kbd>🎛️ Device Manager — Language Stack & Hardware Drivers</kbd> <kbd>_</kbd> <kbd>□</kbd> <kbd>X</kbd>
 
-## `03 / ENGINEERING DOMAINS`
+*Listed in order of familiarity (not arbitrary percentages).*
 
-```text
-┌────────────────────┐  ┌────────────────────┐  ┌────────────────────┐
-│  EMBEDDED SYSTEMS  │  │  MACHINE-LEVEL     │  │  DIGITAL LOGIC     │
-│  MCU / peripherals │  │  ISA / memory      │  │  Verilog / VHDL    │
-│  HW ↔ SW boundary  │  │  assembly / debug  │  │  hardware thinking │
-└────────────────────┘  └────────────────────┘  └────────────────────┘
+| Driver File | Language | Resource Meter | Primary Role |
+| :--- | :--- | :--- | :--- |
+| `PYTHON32.VXD` | **Python** | `██████████` | Tooling · automation · rapid hardware test scripts |
+| `CPP_SYS.DRV` | **C++** | `█████████░` | Systems architecture · performance-critical software |
+| `X86_64.ASM` | **Assembly** | `████████░░` | Machine-level programming · 3D engine internals |
+| `EMBED_C.SYS` | **C** | `███████░░░` | Embedded firmware · bare-metal MCU drivers |
+| `VERILOG.HDL` | **Verilog** | `██████░░░░` | Digital logic · RTL synthesis · FPGA modules |
+| `VHDL_RTL.HDL` | **VHDL** | `█████░░░░░` | Digital design · hardware description & timing |
 
-┌────────────────────┐  ┌────────────────────┐  ┌────────────────────┐
-│  LANGUAGE DESIGN   │  │  GAME TECHNOLOGY   │  │  ENGINEERING TOOLS │
-│  syntax / tooling  │  │  engine internals  │  │  practical software│
-│  compilers / DSLs  │  │  build from zero   │  │  real workflows    │
-└────────────────────┘  └────────────────────┘  └────────────────────┘
-```
+<details>
+<summary><kbd>🔌 Hardware Profiles — Engineering Domains & Operating Principles</kbd> <kbd>_</kbd> <kbd>□</kbd> <kbd>X</kbd></summary>
+<br />
 
-## `04 / LIVE TELEMETRY`
+| Device Class | Domain | Focus Areas |
+| :--- | :--- | :--- |
+| `MCU_BUS.SYS` | **Embedded Systems** | MCU peripherals · bare-metal firmware · HW ↔ SW boundary |
+| `X86_ISA.VXD` | **Machine-Level** | ISA · registers & memory layout · assembly debugging |
+| `RTL_GATE.HDL` | **Digital Logic** | Verilog & VHDL · state machines · hardware thinking |
+| `AST_COMP.DLL` | **Language Design** | DSL syntax · compiler toolchains · PLC automation |
+| `RASTER3D.ASM` | **Game Technology** | 3D engine internals · software rendering · built from zero |
+| `LAB_TOOL.EXE` | **Engineering Tools** | Component inventory · inspectable workflows |
 
+**`C:\CONFIG.SYS` — Operating Principles:**
+1. Understand before abstracting.
+2. Measure before claiming performance.
+3. Debug the cause, not the symptom.
+4. Keep unfinished work clearly labeled.
+5. Build tools when existing tools are not enough.
+6. Prefer inspectable systems over black boxes.
+
+</details>
+
+<details>
+<summary><kbd>📊 C:\WINDOWS\SYSMON.EXE — Live GitHub Telemetry</kbd> <kbd>_</kbd> <kbd>□</kbd> <kbd>X</kbd></summary>
+<br />
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=drug-cat&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2DE2C5&icon_color=F7C873&text_color=C9D1D9" alt="GitHub stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=drug-cat&layout=compact&hide_border=true&bg_color=0D1117&title_color=2DE2C5&text_color=C9D1D9" alt="Most used languages in public repositories" />
-
-<img src="https://streak-stats.demolab.com?user=drug-cat&hide_border=true&background=0D1117&ring=2DE2C5&fire=F7C873&currStreakLabel=2DE2C5&sideLabels=C9D1D9&dates=7F8C98" alt="GitHub contribution streak" />
-
+  <img src="https://github-readme-stats.vercel.app/api?username=drug-cat&show_icons=true&hide_border=false&border_radius=0&bg_color=C0C0C0&title_color=000080&icon_color=008080&text_color=000000" alt="GitHub stats in Win98 style" height="155" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=drug-cat&layout=compact&hide_border=false&border_radius=0&bg_color=C0C0C0&title_color=000080&text_color=000000" alt="Top languages in Win98 style" height="155" />
 </div>
+</details>
 
-<sub>Third-party stats can be cached or temporarily unavailable. Repository language percentages are not a measure of skill.</sub>
-
-## `05 / OPERATING PRINCIPLES`
-
-```text
-[01] Understand before abstracting.
-[02] Measure before claiming performance.
-[03] Debug the cause, not the symptom.
-[04] Keep unfinished work clearly labeled.
-[05] Build tools when existing tools are not enough.
-[06] Prefer inspectable systems over black boxes.
-```
-
-## `06 / TRANSMISSION LOG`
-
-```text
-> scanning public repositories...
-> identifying low-level experiments...
-> more systems under construction
-> release status: follow the repositories
-```
+---
 
 <div align="center">
 
-[![Explore repositories](https://img.shields.io/badge/OPEN_THE_WORKBENCH-181717?style=for-the-badge&logo=github&logoColor=2DE2C5)](https://github.com/drug-cat?tab=repositories)
+<kbd><b>🪟 Start</b></kbd> <kbd>🖳 drug-cat.cpl</kbd> <kbd>📁 C:\WORKBENCH</kbd> <kbd>🐾 cat.exe (Purring)</kbd> <kbd>🕒 12:28 AM</kbd>
 
-<sub>`DRUG-CAT` — built close to the machine.</sub>
+<sub>Built close to the machine · <a href="https://github.com/drug-cat?tab=repositories"><b>drug-cat</b></a></sub>
 
 </div>
